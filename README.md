@@ -26,6 +26,7 @@ If Ollama is down, times out or returns invalid output, the worker falls back to
 
 **Finding: LLM self-reported confidence is not calibrated.** The model gave the ambiguous document the same 0.95 as the obvious ones, so with the LLM the human-review path never triggered. I tested that path with the rule-based classifier instead (`USE_LLM=0`): ambiguous cases get 0.4 and wait in Tasklist.
 
+In production, I would calibrate the threshold on labelled examples, or compute confidence from self-consistency (several samples) or token probabilities, rather than asking the model how sure it is.
 
 ## Tech
 
