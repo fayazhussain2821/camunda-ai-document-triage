@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "camunda-ai-document-traige",
+			"path": "."
+		},
+		{
+			"name": "docs",
+			"path": "../Desktop/camunda-ai-document-triage/docs"
+		}
+	],
+	"settings": {}
+}

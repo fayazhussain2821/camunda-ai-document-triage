@@ -1,0 +1,58 @@
+{
+  "components": [
+    {
+      "text": "**Document:** {{documentName}}\n\n{{documentText}}\n",
+      "type": "text",
+      "layout": {
+        "row": "Row_0q2rica",
+        "columns": null
+      },
+      "id": "Field_16urlwx"
+    },
+    {
+      "text": "AI suggestion: {{category}} (confidence {{confidence}})",
+      "type": "text",
+      "layout": {
+        "row": "Row_0v0d8a2",
+        "columns": null
+      },
+      "id": "Field_0uyxjky"
+    },
+    {
+      "label": "Correct Category",
+      "values": [
+        {
+          "label": "Invoice",
+          "value": "invoice"
+        },
+        {
+          "label": "Complaint",
+          "value": "complaint"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_1hl0bjd",
+        "columns": null
+      },
+      "id": "Field_06viqvy",
+      "key": "category",
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "Review-classification-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  },
+  "schemaVersion": 19
+}
